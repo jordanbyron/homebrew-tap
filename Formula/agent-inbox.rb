@@ -9,6 +9,8 @@ class AgentInbox < Formula
   depends_on "gh"
   depends_on :macos
 
+  conflicts_with "agent-inbox-nightly", because: "both install the agent-inbox binary"
+
   def install
     ldflags = "-s -w -X github.com/jordanbyron/agent-inbox/internal/cli.stampedVersion=v#{version}"
     system "go", "build", *std_go_args(ldflags:), "./cmd/agent-inbox"
