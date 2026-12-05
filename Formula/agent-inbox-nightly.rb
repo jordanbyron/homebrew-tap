@@ -1,9 +1,9 @@
 class AgentInboxNightly < Formula
   desc "Triage inbox for coding agents running in Rex, built from open pull requests"
   homepage "https://github.com/jordanbyron/agent-inbox"
-  url "https://github.com/jordanbyron/agent-inbox/archive/d36b3a78d04972deaa6827536f15c1bd26ab5e3d.tar.gz"
-  version "0.14.0-nightly.20261205.0425.d36b3a7"
-  sha256 "38945bb0951be351ad6d69907b5a7c24ad724178966e0f5a7b412b383662b848"
+  url "https://github.com/jordanbyron/agent-inbox/archive/8973c385eea8775d4ffba03eb7419c2867667b5f.tar.gz"
+  version "0.14.0-nightly.20261205.1245.8973c38"
+  sha256 "646a163faf2a84aefd1a26657e3a3956e4cbfa48c24e88b0d13a7a082d90cdba"
   license "MIT"
 
   depends_on "go" => :build
