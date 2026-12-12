@@ -1,8 +1,8 @@
 class Prguide < Formula
   desc "Walk through a pull request in Rex with Hunk and an agent"
   homepage "https://github.com/jordanbyron/prguide"
-  url "https://github.com/jordanbyron/prguide/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "001fe17ddeaf1d2309607bfbfb724881bea4eff4214d56983f04bc6390f6b480"
+  url "https://github.com/jordanbyron/prguide/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "d6fea8539949de9354df91abe3e6afdfd61b193341718627dfa8fb43b330c612"
   license "MIT"
 
   depends_on "go" => :build
