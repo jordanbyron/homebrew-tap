@@ -1,8 +1,8 @@
 class AgentInbox < Formula
   desc "Triage inbox for coding agents running in Rex"
   homepage "https://github.com/jordanbyron/agent-inbox"
-  url "https://github.com/jordanbyron/agent-inbox/archive/refs/tags/v0.18.1.tar.gz"
-  sha256 "a7de67a3da36e638e0dee7f445a96820090185f864e6a53e2aca988bd6a6ee72"
+  url "https://github.com/jordanbyron/agent-inbox/archive/refs/tags/v0.18.2.tar.gz"
+  sha256 "41e9d754e2272f5e2b2a8aadf1c3abf97eb92b1d2bd10298cdfc01e01def0baf"
   license "MIT"
 
   depends_on "go" => :build
